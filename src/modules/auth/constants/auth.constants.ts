@@ -1,0 +1,3 @@
+export const AUTH_REPOSITORY = Symbol('AUTH_REPOSITORY');
+export const AUTH_BCRYPT_SALT_ROUNDS = 12;
+export const AUTH_PASSWORD_RESET_TTL_MS = 1000 * 60 * 60;

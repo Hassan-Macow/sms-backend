@@ -1,0 +1,7 @@
+export enum StudentStatus {
+  ACTIVE = 'ACTIVE',
+  INACTIVE = 'INACTIVE',
+  GRADUATED = 'GRADUATED',
+  TRANSFERRED = 'TRANSFERRED',
+  SUSPENDED = 'SUSPENDED',
+}
